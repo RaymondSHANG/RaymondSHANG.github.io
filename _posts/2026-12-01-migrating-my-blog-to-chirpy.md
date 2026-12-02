@@ -1,5 +1,5 @@
 ---
-title: "Migrating My Blog to Chirpy: A Complete Guide (Jekyll + GitHub Pages + GitHub Actions)"
+title: "Migrating to Chirpy Theme: A Complete Guide (Jekyll + GitHub Pages + GitHub Actions)"
 description: "Why and how I moved my Jekyll blog from an old theme to Chirpy — starter setup, post migration, front matter conversion, GitHub Pages configuration, and HTML Proofer troubleshooting."
 date: 2026-12-01
 categories: [Blogging]
@@ -17,7 +17,6 @@ Here's what I cover:
 3. [Step-by-step migration](#3-step-by-step-migration)
 4. [GitHub Pages + GitHub Actions](#4-github-pages--github-actions)
 5. [Configuration reference](#5-configuration-reference)
-6. [Pitfalls and how to fix them](#6-pitfalls-and-how-to-fix-them)
 
 > The commands below are the exact ones I used. Adjust paths and names to your own repo.
 {: .prompt-info }
@@ -202,7 +201,7 @@ analytics:
     id: G-R27ZQFK0D4
 
 avatar: /img/avatar-snowdesert.jpg
-timezone: America/Phoenix
+timezone: America/Los_Angeles
 toc: true
 ```
 
@@ -333,20 +332,6 @@ order: 5
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXX"
      crossorigin="anonymous"></script>
 ```
-
----
-
-## 6. Pitfalls and how to fix them
-
-| Symptom | Cause | Fix |
-|---|---|---|
-| `assets/lib` pushed as a gitlink (mode `160000`) | Nested `.git` copied with the assets | `rm -rf assets/lib/.git && git rm -f --cached assets/lib && git add assets/lib` |
-| Build fails with `not an HTTPS link` | `enforce_https: true` by default | Convert links or add `--no-enforce-https` |
-| `false does not exist (ArgumentError)` | Used `--enforce-https false` | Use `--no-enforce-https` |
-| `"a" tag is missing a reference` | Empty Markdown link `[text]()` | Fill in or remove the link |
-| Old URLs 404 after migration | Chirpy default permalink differs | Set `permalink: /:year/:month/:day/:title/` |
-| Math no longer renders | Chirpy loads MathJax per-post | Add `math: true` to math posts |
-| Site looks unchanged after deploy | Old service worker cached the page | Hard refresh (`Cmd+Shift+R`) |
 
 ---
 
