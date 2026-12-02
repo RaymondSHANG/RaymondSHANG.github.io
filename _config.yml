@@ -5,7 +5,7 @@ header-img: img/home-bg.jpg
 email: shangyuan5000@gmail.com
 description: "Exploring Science, Data, and Life – @Yuan’s blog and digital notebook"
 keyword: "Yuan Blog, Blogpost, Generative AI, Big Data, LLM, Machine Learning, Bioinformatics, Statistics"
-url: "RaymondSHANG.github.io" # your host, for absolute URL
+url: "https://raymondshang.github.io" # your host, for absolute URL
 baseurl: "" # for example, '/blog' if your blog hosted on 'host/blog'
 
 # Publish posts or collection documents with a future date.
