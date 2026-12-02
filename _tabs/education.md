@@ -6,10 +6,15 @@ order: 5
 ## Work Experience
 
 - **Walmart — Senior Manager, Data Science, 2025 – Present**
+  - Implemented sophisticated clustering algorithms on historical performance data to identify and validate optimal geo pair selections for testing, maximizing statistical power and experimental validity.
+  - Applied Time-Based Regression Matched Markets (TBR-MM) models to optimize investment allocation across DMAs and estimate minimal detectable lift, supporting quarterly budget planning and test design decisions.
+  - Performed causal analyses with DiD, Synthetic Controls, and Time-Based Regression, quantifying incremental channel performance and supporting optimization through iROAS.
+  - Leveraged Bayesian inference through MCMC, extracting full posterior distributions to ensure robust uncertainty quantification and improve the stability and interpretability of causal effect results.
+  - Standardized Walmart's fiscal calendar media data and applied PyMC-based Media Mix Modeling to estimate media impact, ensuring alignment with individual marketing experimental results.
+  - Architected an API-first experimentation platform (FastAPI, React) with an asynchronous pipeline and a RAG-based LLM chatbot; used vector databases to automate results retrieval and interpretation, significantly reducing design validation cycles.
   - **MMM Development:** Develop and maintain PyMC-based Media Mix Models (MMM) on standardized Walmart fiscal-calendar media data, using Bayesian inference (MCMC) to estimate media impact with full posterior uncertainty quantification.
   - **Marketing Optimization:** Apply MMM and causal inference methods (DiD, Synthetic Controls, Time-Based Regression) to quantify channel-level incremental impact and iROAS, informing multi-million-dollar budget allocation across DMAs and channels.
   - **Campaign Measurement:** Apply MMM to campaign-level performance measurement, aligning modeled results with individual marketing experiments to validate and calibrate campaign effectiveness and support quarterly budget planning.
-  - **Experimentation:** Implement clustering algorithms on historical performance data to identify optimal geo-pair selections and estimate minimal detectable lift, maximizing statistical power for geo experiments and test design.
   - **AI Agent Development:** Architect an API-first experimentation platform (FastAPI, React) with an asynchronous pipeline and a RAG-based LLM chatbot over vector databases, automating results generation and interpretation and significantly reducing design-validation cycles.
 
 - **Research Scientist, University of Arizona**
