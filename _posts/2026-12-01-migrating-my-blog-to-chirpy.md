@@ -370,8 +370,11 @@ Then write the body in Markdown. That's it.
 If you miss the one-command scaffold, add `jekyll-compose` to your `Gemfile`:
 
 ```ruby
-gem "jekyll-compose"
+gem "jekyll-compose", "~> 0.12"
 ```
+
+> These commands run on **your machine**, so you need Ruby and Bundler installed locally first. The repo pins Ruby 3.4 (see `.ruby-version`). Install it with your version manager — e.g. `rbenv install 3.4.0` or `brew install ruby@3.4` — then run `bundle install` once.
+{: .prompt-info }
 
 Then:
 
