@@ -1,7 +1,9 @@
 ---
+
 layout: post
+math: true
 title: "Calculate SNP Heritability"
-subtitle: "Using SumHer"
+description: "Using SumHer"
 date: 2022-09-29 14:59:07
 header-style: text
 catalog: true

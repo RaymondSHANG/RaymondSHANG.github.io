@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Frequently Used Awk Commands"
-subtitle: "For fast text stream manipulations"
+description: "For fast text stream manipulations"
 date: 2022-09-16 09:26:47
 header-style: text
 catalog: true

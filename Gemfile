@@ -1,18 +1,14 @@
-source 'https://rubygems.org'
-gem 'jekyll-paginate'
-group :jekyll_plugins do
-  # ... other gems
-  gem "jekyll-tabs"
+# frozen_string_literal: true
+
+source "https://rubygems.org"
+
+gem "jekyll-theme-chirpy", "~> 7.6"
+
+gem "html-proofer", "~> 5.0", group: :test
+
+platforms :windows, :jruby do
+  gem "tzinfo", ">= 1", "< 3"
+  gem "tzinfo-data"
 end
-gem "jekyll", "~> 4.0"
-#gem "commonmarker"
-#gem pristine commonmarker --version 0.17.13
-#gem pristine eventmachine --version 1.2.7
-#gem pristine ffi --version 1.13.1
-#gem pristine http_parser.rb --version 0.6.0
-#gem pristine nio4r --version 2.5.3
-#gem pristine nokogiri --version 1.10.10
-#gem pristine puma --version 4.3.6
-#gem pristine sassc --version 2.4.0
-#gem pristine unf_ext --version 0.0.7.7
-gem "rake"
+
+gem "wdm", "~> 0.2.0", :platforms => [:windows]

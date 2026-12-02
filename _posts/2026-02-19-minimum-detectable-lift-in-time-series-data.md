@@ -1,7 +1,9 @@
 ---
+
 layout: post
+math: true
 title: "Minimum Detectable Effect in Time Series Data"
-subtitle: "Explain in code and formula"
+description: "Explain in code and formula"
 date: 2026-02-19 23:04:34
 header-style: text
 catalog: true

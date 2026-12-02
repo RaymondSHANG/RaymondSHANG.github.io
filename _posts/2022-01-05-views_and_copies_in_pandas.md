@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Views_and_Copies_in_pandas"
-subtitle: "explained_with_examples"
+description: "explained_with_examples"
 date: 2022-01-05 01:56:14
 header-style: text
 catalog: true

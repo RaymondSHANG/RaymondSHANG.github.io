@@ -1,7 +1,9 @@
 ---
+
 layout: post
+math: true
 title: "Quantifying Cumulative Lift Variance in Time Based Regression"
-subtitle: "variance decomposition"
+description: "variance decomposition"
 date: 2026-02-20 00:51:13
 header-style: text
 catalog: true

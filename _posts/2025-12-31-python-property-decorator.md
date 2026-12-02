@@ -1,7 +1,9 @@
 ---
+
 layout: post
+math: true
 title: "Python Property Decorator"
-subtitle: "explained with examples"
+description: "explained with examples"
 date: 2025-12-31 12:31:21
 header-style: text
 catalog: true

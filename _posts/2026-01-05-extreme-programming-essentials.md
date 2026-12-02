@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Extreme Programming Essentials"
-subtitle: "5 most important tips"
+description: "5 most important tips"
 date: 2026-01-05 10:47:36
 header-style: text
 catalog: true

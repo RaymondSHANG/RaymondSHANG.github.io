@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Power Analysis for ANOVA"
-subtitle: "Post hoc ANOVA type 2 and type 3 analysis"
+description: "Post hoc ANOVA type 2 and type 3 analysis"
 date: 2025-06-19 15:29:22
 header-style: text
 catalog: true

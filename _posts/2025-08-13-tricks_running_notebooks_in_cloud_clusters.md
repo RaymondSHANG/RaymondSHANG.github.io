@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "tricks_running_notebooks_in_cloud_clusters"
-subtitle: "env_long run_etc"
+description: "env_long run_etc"
 date: 2025-08-13 14:23:41
 header-style: text
 catalog: true

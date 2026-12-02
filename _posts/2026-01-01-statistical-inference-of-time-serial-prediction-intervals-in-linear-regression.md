@@ -1,7 +1,9 @@
 ---
+
 layout: post
+math: true
 title: "Statistical Inference of Time Series Prediction Intervals in Linear Regression"
-subtitle: "Understanding the cihw calculation in Time Based Regression"
+description: "Understanding the cihw calculation in Time Based Regression"
 date: 2026-01-01 10:10:26
 header-style: text
 catalog: true

@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Deep Dive: How Google's TBR Matched Markets Algorithm Searches for Treatments and Controls"
-subtitle: "searching strategies explained"
+description: "searching strategies explained"
 date: 2026-01-02 23:09:12
 header-style: text
 catalog: true

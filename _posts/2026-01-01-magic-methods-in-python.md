@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Magic Methods in Python"
-subtitle: "with examples"
+description: "with examples"
 date: 2026-01-01 11:11:04
 header-style: text
 catalog: true

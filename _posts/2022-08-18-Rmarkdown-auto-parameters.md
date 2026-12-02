@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Generate automatic reports using R markdown"
-subtitle: "Parameters from R to yaml to markdown"
+description: "Parameters from R to yaml to markdown"
 date: 2022-08-18 16:41:57
 header-style: text
 catalog: true

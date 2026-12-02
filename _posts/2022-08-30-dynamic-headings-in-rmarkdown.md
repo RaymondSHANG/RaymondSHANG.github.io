@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Dynamic Headings in Rmarkdown"
-subtitle: "Output text as raw Markdown content"
+description: "Output text as raw Markdown content"
 date: 2022-08-30 17:22:55
 header-style: text
 catalog: true

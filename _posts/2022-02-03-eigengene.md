@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Eigengene: explaination and reproduce"
-subtitle: "WGCNA"
+description: "WGCNA"
 date: 2022-02-03 00:35:51
 header-style: text
 catalog: true

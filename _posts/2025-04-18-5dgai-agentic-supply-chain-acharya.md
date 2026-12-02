@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "SupplyChain Acharya:AI Agent for Retail Challenge"
-subtitle: "Gen AI Capstone 2025Q1 by Kaggle"
+description: "Gen AI Capstone 2025Q1 by Kaggle"
 date: 2025-04-18 14:24:45
 header-style: text
 catalog: true

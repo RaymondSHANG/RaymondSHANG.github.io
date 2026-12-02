@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Dropbox is stuck at syncing xxx files"
-subtitle: "solved through fixing hardlinks and permissions"
+description: "solved through fixing hardlinks and permissions"
 date: 2022-06-02 15:46:47
 header-style: text
 catalog: true

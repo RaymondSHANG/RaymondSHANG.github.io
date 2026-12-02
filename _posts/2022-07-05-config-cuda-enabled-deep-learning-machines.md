@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Config cuda enabled deep learning machines"
-subtitle: "version matches matters"
+description: "version matches matters"
 date: 2022-07-05 10:57:38
 header-style: text
 catalog: true

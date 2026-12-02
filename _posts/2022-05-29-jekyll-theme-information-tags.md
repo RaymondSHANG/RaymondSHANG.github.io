@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "jekyll theme information tags"
-subtitle: "note warning tip important callout"
+description: "note warning tip important callout"
 date: 2022-05-29 19:08:48
 header-style: text
 catalog: true

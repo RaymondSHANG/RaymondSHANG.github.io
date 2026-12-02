@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "RNAseq analysis pipline update"
-subtitle: "Building an RNA Seq Pipeline for Reproducible Research and Reporting"
+description: "Building an RNA Seq Pipeline for Reproducible Research and Reporting"
 date: 2023-05-23 19:31:19
 header-style: text
 catalog: true

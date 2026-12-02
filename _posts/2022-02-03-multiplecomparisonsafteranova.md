@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Multiple Comparisons After ANOVA"
-subtitle: "with p adjusted"
+description: "with p adjusted"
 date: 2022-02-03 16:18:49
 header-style: text
 catalog: true

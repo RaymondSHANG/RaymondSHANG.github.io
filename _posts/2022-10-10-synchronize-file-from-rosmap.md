@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Synchronize file from ROSMAP"
-subtitle: "synaspeclient and synapseutils"
+description: "synaspeclient and synapseutils"
 date: 2022-10-10 11:38:43
 header-style: text
 catalog: true

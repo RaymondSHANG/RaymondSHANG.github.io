@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Analyzing MIMIC dataset using various machine learning models"
-subtitle: "From data cleaning to model evaluation"
+description: "From data cleaning to model evaluation"
 date: 2022-10-13 17:08:01
 header-style: text
 catalog: true

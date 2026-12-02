@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Windows ubuntu duo system"
-subtitle: "efi_boot"
+description: "efi_boot"
 date: 2022-07-01 13:59:20
 header-style: text
 catalog: true

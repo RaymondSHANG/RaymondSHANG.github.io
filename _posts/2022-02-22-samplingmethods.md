@@ -1,7 +1,9 @@
 ---
+
 layout: post
+math: true
 title: "Sampling Methods"
-subtitle: "MCMC and Beyond"
+description: "MCMC and Beyond"
 date: 2022-02-22 15:57:08
 header-style: text
 catalog: true

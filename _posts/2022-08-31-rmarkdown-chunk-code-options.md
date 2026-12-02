@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Rmarkdown chunk code options"
-subtitle: "Hide code, text output, messages, or plots"
+description: "Hide code, text output, messages, or plots"
 date: 2022-08-31 10:05:30
 header-style: text
 catalog: true

@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "git multiprofile settings"
-subtitle: "multithread roles"
+description: "multithread roles"
 date: 2022-09-21 11:09:03
 header-style: text
 catalog: true

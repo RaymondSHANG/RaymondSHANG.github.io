@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "config R libPath in ubuntu"
-subtitle: "by specify lib"
+description: "by specify lib"
 date: 2022-07-07 10:17:29
 header-style: text
 catalog: true

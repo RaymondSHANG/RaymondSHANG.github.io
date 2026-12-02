@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "DataTable"
-subtitle: "withExamples"
+description: "withExamples"
 date: 2022-01-06 22:41:32
 header-style: text
 catalog: true

@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Python Google Scholar"
-subtitle: "Web Scraping with Selenium"
+description: "Web Scraping with Selenium"
 date: 2021-09-07 14:52:50
 header-style: text
 catalog: true

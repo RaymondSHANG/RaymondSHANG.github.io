@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Rewrite A Class In A Third party Package"
-subtitle: "From Runtime Replacement To Classpath Shadowing"
+description: "From Runtime Replacement To Classpath Shadowing"
 date: 2026-01-02 23:29:05
 header-style: text
 catalog: true

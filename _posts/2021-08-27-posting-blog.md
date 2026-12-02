@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Posting Blog"
-subtitle: "Fast Blog Settings"
+description: "Fast Blog Settings"
 date: 2021-08-27 17:25:13
 header-style: text
 catalog: true

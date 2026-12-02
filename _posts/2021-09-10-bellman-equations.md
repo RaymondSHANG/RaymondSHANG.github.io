@@ -1,7 +1,8 @@
 ---
+
 layout: post
 title: "Bellman Equations"
-subtitle: "Deep reinforcement learning series"
+description: "Deep reinforcement learning series"
 date: 2021-09-10 17:35:30
 header-style: text
 catalog: true
