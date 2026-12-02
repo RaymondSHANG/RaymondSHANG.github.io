@@ -81,17 +81,14 @@
     </script>
     {% endif %}
 
-    <!-- Google Analytics -->
+    <!-- Google Analytics (GA4) -->
     {% if site.ga_measure_id %}
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=" + '{{ site.ga_measure_id }}'></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga_measure_id }}"></script>
     <script>
-        var _gamId = '{{ site.ga_measure_id }}';
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
-
-        gtag('config', _gamId);
+        gtag('config', '{{ site.ga_measure_id }}');
     </script>
     {% endif %}
 
