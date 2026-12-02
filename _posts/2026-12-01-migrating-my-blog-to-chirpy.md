@@ -17,6 +17,7 @@ Here's what I cover:
 3. [Step-by-step migration](#3-step-by-step-migration)
 4. [GitHub Pages + GitHub Actions](#4-github-pages--github-actions)
 5. [Configuration reference](#5-configuration-reference)
+6. [A new way to start a new post](#6-a-new-way-to-start-a-new-post)
 
 > The commands below are the exact ones I used. Adjust paths and names to your own repo.
 {: .prompt-info }
@@ -332,6 +333,60 @@ order: 5
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXX"
      crossorigin="anonymous"></script>
 ```
+
+---
+
+## 6. A new way to start a new post
+
+The old theme had a `Rakefile` task that scaffolded a post for me:
+
+```bash
+rake post title="My Post" subtitle="A subtitle"
+```
+
+Chirpy doesn't ship a rake task, so here's the new workflow.
+
+### 6.1 The manual way (no tools needed)
+
+Create a file `_posts/YYYY-MM-DD-slug.md` and add front matter:
+
+```markdown
+---
+title: "My Post"
+description: "A short summary (shown in previews and SEO meta)"
+date: 2026-12-01
+categories: [Blogging]
+tags: [Jekyll, Chirpy]
+math: true    # only if the post contains LaTeX
+---
+
+Your content here...
+```
+
+Then write the body in Markdown. That's it.
+
+### 6.2 Use `jekyll-compose` (the `rake post` equivalent)
+
+If you miss the one-command scaffold, add `jekyll-compose` to your `Gemfile`:
+
+```ruby
+gem "jekyll-compose"
+```
+
+Then:
+
+```bash
+bundle exec jekyll post "My New Post"            # -> _posts/2026-12-01-my-new-post.md
+bundle exec jekyll draft "My Draft"              # -> _drafts/my-draft.md
+bundle exec jekyll publish _drafts/my-draft.md   # move a draft into _posts/
+```
+
+Because the site is built with GitHub Actions (not the classic Pages whitelist), extra plugins like this work out of the box.
+
+### 6.3 Drafts and scheduling
+
+- Put unfinished posts in `_drafts/` — they are not published.
+- A post with a future `date` stays hidden until that date arrives, which is perfect for scheduling weekly posts: write ahead, set a future date, and it goes live automatically.
 
 ---
 
