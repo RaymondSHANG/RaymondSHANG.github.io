@@ -222,7 +222,7 @@ defaults:
 
 ### 3.8 Restore legacy includes
 
-My old posts used custom includes like `{% include linksref.html %}`, `{% include note.html content="..." %}`, and `{% include callout.html ... %}`. I restored those include files and added a small CSS block (in `_includes/metadata-hook.html`, which Chirpy injects right before `</head>`) so the old alert/callout markup still renders nicely in both light and dark mode.
+My old posts used custom includes — `linksref.html`, `note.html`, `callout.html`, and similar — so I restored those files under `_includes/` and added a small CSS block (in `_includes/metadata-hook.html`, which Chirpy injects right before `</head>`) so the old alert/callout markup still renders nicely in both light and dark mode.
 
 ---
 
