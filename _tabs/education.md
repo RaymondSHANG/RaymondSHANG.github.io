@@ -5,6 +5,14 @@ order: 5
 
 ## Work Experience
 
+- **Walmart — Data Scientist (Contract), 07/2025 – Present**
+  - Implemented sophisticated clustering algorithms on historical performance data to identify and validate optimal geo pair selections for testing, maximizing statistical power and experimental validity.
+  - Applied Time-Based Regression Matched Markets (TBR-MM) models to optimize investment allocation across DMAs and estimate minimal detectable lift, supporting quarterly budget planning and test design decisions.
+  - Performed causal analyses with DiD, Synthetic Controls, and Time-Based Regression, quantifying incremental channel performance and supporting optimization through iROAS.
+  - Leveraged Bayesian inference through MCMC, extracting full posterior distributions to ensure robust uncertainty quantification and improve the stability and interpretability of causal effect results.
+  - Standardized Walmart's fiscal calendar media data and applied PyMC-based Media Mix Modeling to estimate media impact, ensuring alignment with individual marketing experimental results.
+  - Architected an API-first experimentation platform (FastAPI, React) with an asynchronous pipeline and a RAG-based LLM chatbot; used vector databases to automate results retrieval and interpretation, significantly reducing design validation cycles.
+
 - **Research Scientist, University of Arizona**
   - Research Assistant Professor, University of Arizona, 2020
   - Research Specialist, Principle, University of Arizona, 2017-2019
@@ -26,5 +34,5 @@ order: 5
 
 - Computer Science (Machine Learning Specification), Master of Science, Georgia Institute of Technology, Dec 2024
 - Statistics, Master of Science, University of Arizona, 2020
-- Biochemistry, Doctor of Philosophy, Hong Kong University of Science and Technology, 2014
+- Biochemistry (Protein structure and Bioinformatics), Doctor of Philosophy, Hong Kong University of Science and Technology, 2014
 - Bioinformatics, Bachelor of Science, Shanghai Jiao Tong University, 2009
