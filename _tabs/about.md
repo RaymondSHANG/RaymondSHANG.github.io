@@ -14,17 +14,26 @@ Hi, I'm Yuan SHANG. I'm a Senior Manager, Data Scientist working at Walmart.
 - Marketing
 - Time series data analysis
 - Bayesian
-- MMM (Marketing Mix Model) models and inference
+- MMM (Marketing Mix Model) model platform development
+- MMM results reporting
 - Marketing AI agent development 
 
 
 ## Previous Projects
 
-My previous research focused on computational biology, searching for new therapeutic opportunities for Alzheimer's Disease:
+**University of Arizona — Data Scientist / Assistant Scientific Investigator (2017–2025)**
 
-- Developed multi-scale network integration methods to explore potential beneficial mechanisms in drug development. I integrated previously accumulated omics data from both animal models and phase I clinical trial human datasets in the lab, and identified potential mechanisms of how the drug could improve patients. The network approach explained how the drug works, and together with our other results, the phase 2 clinical trial was approved in August 2019.
-- Explored new drug targets for Alzheimer's Disease, focusing on disease classification based on publicly available datasets (including genomics, epigenomics, transcriptomics, proteomics and metabolomics). Alzheimer's has distinct pathologies based on the multi-omics network, and I built prediction models based on network and machine learning techniques. This work advanced the field of personalized medicine and pointed to new drug targets for specific Alzheimer's subtypes.
-- Investigated novel factors that affect Alzheimer's Disease progression. Our data showed that lifestyle and medical treatment could affect AD progression dramatically. With early access to the All of Us dataset and the UK Biobank, I explored novel factors affecting Alzheimer's disease progression using machine learning approaches.
+- Led and mentored 10+ junior scientists in statistical inference, ML techniques, and reproducible research practices.
+- Directed 10+ multi-institution analytics collaborations, designing reproducible pipelines for high-dimensional omics and clinical datasets.
+- Built and maintained large-scale data processing systems for 1,000+ animal/human datasets, standardizing metadata for cross-study integration.
+- Fine-tuned LLMs (T5) for domain-specific summarization, optimizing training with mixed precision (FP16/FP32) and gradient accumulation.
+- Applied statistical modeling and ML to real-world evidence datasets (NACC, ADNI), identifying drug-repurposing opportunities benefiting 5M+ potential patients.
+
+**Hong Kong University of Science and Technology — Research Scientist (2014–2016)**
+
+- Designed computational pattern-matching and sequence-analysis methods for target identification and hypothesis validation.
+- Engineered protein sequence features to improve predictive model performance in target discovery.
+- Developed automated literature mining workflows with web crawlers and keyword-based evidence extraction.
 
 ## 关于本站
 
