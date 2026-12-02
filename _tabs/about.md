@@ -10,16 +10,20 @@ Hi, I'm Yuan SHANG. I'm a Senior Manager, Data Scientist working at Walmart.
 
 ## Main focus
 
-- Experimentation
-- Marketing
-- Time series data analysis
-- Bayesian
-- MMM (Marketing Mix Model) model platform development
-- MMM results reporting
-- Marketing AI agent development 
+- Applied Data Science & Bayesian ML
+PyMC, MCMC, MMM, uncertainty quantification, marketing optimization
+
+- Causal Inference & Experimentation
+Geo-testing, DiD, Synthetic Control, matched markets, statistical power
+
+- Generative AI & Agentic Systems
+LLM agents, RAG, vector databases, automated insight generation
+
+- AI/ML Platform Engineering
+FastAPI, React, asynchronous pipelines, API-first architecture, Concord CI/CD
 
 
-## Previous Projects
+## Previous Work
 
 **University of Arizona — Data Scientist / Assistant Scientific Investigator (2017–2025)**
 
