@@ -72,7 +72,7 @@ The whole process to calculate individual SNP heritability is very complicated, 
 {{note}}<br/>
 1. It would be very useful if we could automatically assign an individual's race based on his/her genetics information, and then choose the ref panel automatically, and calculate race specific heritability model parameters.<br/>
 2. All applications of SumHer require a tagging file, which records the (relative) expected heritability tagged by each predictor. To create this tagging file requires a (well-matched) Reference Panel(imputed or sequencing data, retaining SNPs with MAF above 0.005 and information score above 0.8)<br/>
-3. At the time of Sept 28, 2022. Based on <a href="http://dougspeed.com/calculate-taggings/">[Dougspeed's suggestions]</a>: <br/>
+3. At the time of Sept 28, 2022. Based on [Dougspeed's suggestions](https://dougspeed.com/calculate-taggings/): <br/>
    When analysing human data, we recommend using the BLD-LDAK Model to estimate SNP Heritability or Heritability Enrichments (for pre-defined categories), using the LDAK-Thin Model to estimate Genetic Correlations, and using the BLD-LDAK+Alpha Model to estimate the selection-related parameter alpha. When analysing non-human data, we recommend always using the LDAK-Thin Model.
 {{end}}
 

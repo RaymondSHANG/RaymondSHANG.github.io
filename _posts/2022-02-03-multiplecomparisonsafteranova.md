@@ -171,7 +171,7 @@ summary(as.glht(contrast(ref1, c_list)), test = adjusted("free"))
 ```
 
 ## DIY Contrasts
-I found a very good online resourse by [Rose Maier](http://rstudio-pubs-static.s3.amazonaws.com/65059_586f394d8eb84f84b1baaf56ffb6b47f.html) published in 2015, demostrating how R contrasts work in lm() models.
+I found a very good online resourse by [Rose Maier](https://rstudio-pubs-static.s3.amazonaws.com/65059_586f394d8eb84f84b1baaf56ffb6b47f.html) published in 2015, demostrating how R contrasts work in lm() models.
 
 This article also showed how to DIY your own contrasts. 
 >"contrasts() command isn’t actually expecting contrast weights, like you might think. It’s built for coding schemes (like traditional dummy coding), so it’s actually expecting the inverse of the matrix of desired contrast weights, which can be thought of as the contrast coding scheme rather than the contrast weights themselves (eye roll). This is very frustratingly not at all clear in the help documentation for the function, or in the many webpages providing examples and tutorials on how to use it."

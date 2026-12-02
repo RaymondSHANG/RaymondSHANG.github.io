@@ -55,11 +55,11 @@ The (a) method requires the fewest resources, (b) requires a good deal of resour
 So, I choose option (c) here. 
 1. Download genome and transriptome files (Mouse as an example, For rat, using the name toplevel.fa.gz[which is the same to primary_assembly])
    
-   Genome file: [Mus_musculus.GRCm39.dna.primary_assembly.fa.gz](http://ftp.ensembl.org/pub/release-104/fasta/mus_musculus/dna/Mus_musculus.GRCm39.dna.primary_assembly.fa.gz)
+   Genome file: [Mus_musculus.GRCm39.dna.primary_assembly.fa.gz](https://ftp.ensembl.org/pub/release-104/fasta/mus_musculus/dna/Mus_musculus.GRCm39.dna.primary_assembly.fa.gz)
 
-   cDNA: [Mus_musculus.GRCm39.cdna.all.fa.gz](http://ftp.ensembl.org/pub/release-104/fasta/mus_musculus/cdna/Mus_musculus.GRCm39.cdna.all.fa.gz)
+   cDNA: [Mus_musculus.GRCm39.cdna.all.fa.gz](https://ftp.ensembl.org/pub/release-104/fasta/mus_musculus/cdna/Mus_musculus.GRCm39.cdna.all.fa.gz)
 
-   ncRNA: [Mus_musculus.GRCm39.ncrna.fa.gz](http://ftp.ensembl.org/pub/release-104/fasta/mus_musculus/ncrna/Mus_musculus.GRCm39.ncrna.fa.gz)
+   ncRNA: [Mus_musculus.GRCm39.ncrna.fa.gz](https://ftp.ensembl.org/pub/release-104/fasta/mus_musculus/ncrna/Mus_musculus.GRCm39.ncrna.fa.gz)
    
 2. Generate decoys.txt
    ```bash

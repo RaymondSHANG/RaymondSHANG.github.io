@@ -17,7 +17,7 @@ tags:
 
 ## 正文
 
-这个博客的框架来源 [GitHub Pages](https://pages.github.com/) + [Jekyll](http://jekyllrb.com/) 快速 Building Blog 的技术方案。
+这个博客的框架来源 [GitHub Pages](https://pages.github.com/) + [Jekyll](https://jekyllrb.com/) 快速 Building Blog 的技术方案。
 
 其优点非常明显：
 

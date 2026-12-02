@@ -15,7 +15,7 @@ tags: [SumHer,GWAS,Heritability Model,tagging,awk]
 
 # Taggings in heritability modeling
 All applications of SumHer require a tagging file, which records the (relative) expected heritability tagged by each predictor.
-Recommendations from [Dougspeed](http://dougspeed.com/calculate-taggings/):
+Recommendations from [Dougspeed](https://dougspeed.com/calculate-taggings/):
 1.  To create this tagging file requires a (well-matched) Reference Panel. Using an extensive panel (e.g., imputed or sequencing data, retaining SNPs with MAF above 0.005 and information score above 0.8).
 2. When calculating the tagging file, you must specify a Heritability Model. 
 3. When analysing human data:

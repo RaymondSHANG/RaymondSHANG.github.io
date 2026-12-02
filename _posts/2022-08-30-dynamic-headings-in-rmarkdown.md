@@ -116,7 +116,7 @@ print(
 ````
 
 ## 4.Change fig.width and fig.height Dynamically Within an R Markdown Chunk
-This part is from [Michael J Williams' blog ](http://michaeljw.com/blog/post/subchunkify/)
+This part is from [Michael J Williams' blog ](https://michaeljw.com/blog/post/subchunkify/)
 ````
 # First,define function
 ```

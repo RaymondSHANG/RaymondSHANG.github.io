@@ -23,7 +23,7 @@ I found high content of Illumina Adaptor sequence in the fastq files from fastqc
 1. [fastp](https://github.com/OpenGene/fastp)
 2. [Cutadapt](https://cutadapt.readthedocs.io/en/stable/) or [trim_galore](https://github.com/FelixKrueger/TrimGalore), which is fastq+cutadapt
 3. [BBDuk](https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/bbduk-guide/) is part of [bbtools](https://jgi.doe.gov/data-and-tools/bbtools/)
-4. [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
+4. [Trimmomatic](https://www.usadellab.org/cms/?page=trimmomatic)
    
 ## fastp
 fastp is the latest among these 4. fastp is developed in C++ with multithreading supported to afford high performance. It is much faster than Cutadapt and Trimmomatic, according to their original paper published in 2018.

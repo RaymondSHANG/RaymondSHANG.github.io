@@ -24,7 +24,7 @@ I failed to find "bs-callout" stype in my previous css files, after adding "cust
 ```
 
 ## Older version
-Based on the order version, in order to use these alerts or callouts, put this include at the top of your page, just below your frontmatter, check [here](http://parpersson.github.io/Manualmall/alerts/):
+Based on the order version, in order to use these alerts or callouts, put this include at the top of your page, just below your frontmatter, check [here](https://parpersson.github.io/Manualmall/alerts/):
 
 ```
 {%raw%}{% include linksref.html %}{% endraw%}

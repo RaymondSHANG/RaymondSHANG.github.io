@@ -16,7 +16,7 @@ I've worked on large dataset for a long time. Previously, I mainly used datafram
 
 Acutually, just with a few practice with data.table, I have much better understanding why the community developed tibble after dataframe, and then with data.table. Also, I used 'rownames' a lot. Maybe I should find some alternative to in my later codes.
 
-Below are some example codes I summarized based on [Deepanshu Bhalla]()'s blog,[Colby RUG,Manny Gimond](https://mgimond.github.io/rug_2019_12/Index.html) and my own experience:
+Below are some example codes I summarized based on [Deepanshu Bhalla](https://www.listendata.com/)'s blog,[Colby RUG,Manny Gimond](https://mgimond.github.io/rug_2019_12/Index.html) and my own experience:
 
 ```R
 rm(list=ls())
