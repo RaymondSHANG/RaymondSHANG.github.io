@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 math: true
 title: "Statistical Inference of Time Series Prediction Intervals in Linear Regression"
@@ -8,6 +9,7 @@ date: 2026-01-01 10:10:26
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [OLS, Regression, TBR, Time Based Regression, Interval, Time Series]
 ---
 {% include linksref.html %}

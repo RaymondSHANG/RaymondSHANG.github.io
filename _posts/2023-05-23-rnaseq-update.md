@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "RNAseq analysis pipline update"
 description: "Building an RNA Seq Pipeline for Reproducible Research and Reporting"
@@ -7,6 +8,7 @@ date: 2023-05-23 19:31:19
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [RNA Sequencing, R, DESeq2, GSEA, Over-representation test,ClusterProfile, Pathview, PCA analysis, Salmon, Pathway analysis,knit, html]
 ---
 {% include linksref.html %}

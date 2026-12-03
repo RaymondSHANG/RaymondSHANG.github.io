@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Dynamic Headings in Rmarkdown"
 description: "Output text as raw Markdown content"
@@ -7,6 +8,7 @@ date: 2022-08-30 17:22:55
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [R,markdown,dynamic heading,knitr]
 ---
 {% include linksref.html %}

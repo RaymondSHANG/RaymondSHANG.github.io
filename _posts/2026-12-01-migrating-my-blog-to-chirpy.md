@@ -1,4 +1,5 @@
 ---
+
 title: "Migrating to Chirpy Theme: A Complete Guide (Jekyll + GitHub Pages + GitHub Actions)"
 description: "Why and how I moved my Jekyll blog from an old theme to Chirpy — starter setup, post migration, front matter conversion, GitHub Pages configuration, and HTML Proofer troubleshooting."
 date: 2026-12-01

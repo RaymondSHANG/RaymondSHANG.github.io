@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "git multiprofile settings"
 description: "multithread roles"
@@ -7,6 +8,7 @@ date: 2022-09-21 11:09:03
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [git,profile]
 ---
 {% include linksref.html %}

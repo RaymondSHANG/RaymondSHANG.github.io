@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 math: true
 title: "Python Property Decorator"
@@ -8,6 +9,7 @@ date: 2025-12-31 12:31:21
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [decorator, python, property,dataclass]
 ---
 {% include linksref.html %}

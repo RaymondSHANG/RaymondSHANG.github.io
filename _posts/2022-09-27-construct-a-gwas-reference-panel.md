@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 math: true
 title: "Construct a GWAS reference panel for AD"
@@ -8,6 +9,7 @@ date: 2022-09-27 14:19:59
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [Heritability Models, GWAS, plink, 1000 Genomes Project, imputations, summary statistics]
 ---
 {% include linksref.html %}

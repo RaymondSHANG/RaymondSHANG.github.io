@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Synchronize file from ROSMAP"
 description: "synaspeclient and synapseutils"
@@ -7,6 +8,7 @@ date: 2022-10-10 11:38:43
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [Python, ROSMAP, Omics, Big data, Synpase]
 ---
 {% include linksref.html %}

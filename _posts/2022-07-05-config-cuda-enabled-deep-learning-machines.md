@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Config cuda enabled deep learning machines"
 description: "version matches matters"
@@ -7,6 +8,7 @@ date: 2022-07-05 10:57:38
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [cuda, cuDNN, cudatoolkits, pytorch, tensorflow]
 ---
 {% include linksref.html %}

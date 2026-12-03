@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 math: true
 title: "Minimum Detectable Effect in Time Series Data"
@@ -8,6 +9,7 @@ date: 2026-02-19 23:04:34
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [MDE, TBR, Google, Regression, Time Series, F-test, CUPED,Variance Reduction]
 ---
 {% include linksref.html %}

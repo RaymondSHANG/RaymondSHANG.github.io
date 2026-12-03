@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "config of a xamp or xapp server"
 description: "manually"
@@ -7,6 +8,7 @@ date: 2022-11-08 16:27:44
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [Apache,SQL, MySQL, Postgresql, PHP]
 ---
 {% include linksref.html %}

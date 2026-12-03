@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Windows ubuntu duo system"
 description: "efi_boot"
@@ -7,6 +8,7 @@ date: 2022-07-01 13:59:20
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [Windows,Ubuntu,Duo boot]
 ---
 {% include linksref.html %}

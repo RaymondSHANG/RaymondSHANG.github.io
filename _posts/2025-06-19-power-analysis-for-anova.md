@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Power Analysis for ANOVA"
 description: "Post hoc ANOVA type 2 and type 3 analysis"
@@ -7,6 +8,7 @@ date: 2025-06-19 15:29:22
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [Power Analysis, Python, R, statsmodels, car, ANOVA, Type II SS (sums of squares), Type III SS, FTestPower, TTestIndPower]
 ---
 {% include linksref.html %}

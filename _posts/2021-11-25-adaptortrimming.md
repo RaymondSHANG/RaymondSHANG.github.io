@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Adaptor Trimming"
 description: "2021_update"
@@ -7,6 +8,7 @@ date: 2021-11-25 18:57:27
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [fastp, Cutadapt, BBDuk, Trimmomatic]
 ---
 

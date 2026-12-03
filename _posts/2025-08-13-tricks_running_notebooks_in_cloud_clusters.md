@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "tricks_running_notebooks_in_cloud_clusters"
 description: "env_long run_etc"
@@ -7,6 +8,7 @@ date: 2025-08-13 14:23:41
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: ['cloud','cluster','notebook','long run','env','sql','line magics','cell magics','autosave','autoload','gcloud storage','Bucket','gcloud']
 ---
 {% include linksref.html %}

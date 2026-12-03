@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Eigengene: explaination and reproduce"
 description: "WGCNA"
@@ -7,6 +8,7 @@ date: 2022-02-03 00:35:51
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [R,WGCNA,SVD,PCA,Eigengene]
 ---
 >wake up!

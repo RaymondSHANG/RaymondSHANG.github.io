@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Python Google Scholar"
 description: "Web Scraping with Selenium"
@@ -7,6 +8,7 @@ date: 2021-09-07 14:52:50
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: 
     - Google Scholar
     - Web Scaping

@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Frequently Used Awk Commands"
 description: "For fast text stream manipulations"
@@ -7,6 +8,7 @@ date: 2022-09-16 09:26:47
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [awk, shell, scripts, text stream]
 ---
 {% include linksref.html %}

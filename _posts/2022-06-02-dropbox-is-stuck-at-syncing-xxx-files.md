@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Dropbox is stuck at syncing xxx files"
 description: "solved through fixing hardlinks and permissions"
@@ -7,6 +8,7 @@ date: 2022-06-02 15:46:47
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [Dropbox,Mac,syncing,setting]
 ---
 {% include linksref.html %}

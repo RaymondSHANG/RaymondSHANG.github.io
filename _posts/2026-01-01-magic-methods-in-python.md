@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Magic Methods in Python"
 description: "with examples"
@@ -7,6 +8,7 @@ date: 2026-01-01 11:11:04
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [magic methods, dunder methods, double underscore, python]
 ---
 {% include linksref.html %}

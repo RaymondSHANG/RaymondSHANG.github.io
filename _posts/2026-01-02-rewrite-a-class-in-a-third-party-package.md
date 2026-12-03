@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Rewrite A Class In A Third party Package"
 description: "From Runtime Replacement To Classpath Shadowing"
@@ -7,6 +8,7 @@ date: 2026-01-02 23:29:05
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [python, Monkey Patching, Runtime Replacement, Rewrite class]
 ---
 {% include linksref.html %}

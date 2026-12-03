@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "DataTable"
 description: "withExamples"
@@ -7,6 +8,7 @@ date: 2022-01-06 22:41:32
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [data.table,R,SQL,examples]
 ---
 >sweet!

@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "jekyll markdown tabs"
 description: "Using Navtabs"
@@ -7,6 +8,7 @@ date: 2022-05-29 12:33:26
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Blogging]
 tags: [github,markdown,Navtabs]
 ---
 >The palest ink is better than the best memory

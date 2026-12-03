@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Extreme Programming Essentials"
 description: "5 most important tips"
@@ -7,6 +8,7 @@ date: 2026-01-05 10:47:36
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [XP, Agile, Tips, Extreme Programming, Test First, Pairing, Refactoring, Integration]
 ---
 {% include linksref.html %}

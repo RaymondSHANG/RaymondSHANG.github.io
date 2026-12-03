@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Analyzing MIMIC dataset using various machine learning models"
 description: "From data cleaning to model evaluation"
@@ -7,6 +8,7 @@ date: 2022-10-13 17:08:01
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [EHR, machine learning, SQL, R, database, MIMIC]
 ---
 {% include linksref.html %}

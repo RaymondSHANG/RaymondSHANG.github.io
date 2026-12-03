@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Deep Dive: How Google's TBR Matched Markets Algorithm Searches for Treatments and Controls"
 description: "searching strategies explained"
@@ -7,6 +8,7 @@ date: 2026-01-02 23:09:12
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [TBR, TBRMM, Gready Search, Hill Climb, Priority Queue]
 ---
 {% include linksref.html %}

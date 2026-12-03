@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Updated RNAseq Pipeline Using NextFlow"
 description: "A modular, scalable, and reproducible workflow for RNA-seq data analysis with built-in QC, alignment, and quantification steps"
@@ -7,6 +8,7 @@ date: 2023-10-01 15:08:26
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [RNASeq, NextFlow, nf, Salmon, FastQC, MultiQC, featureCount, Groovy]
 ---
 {% include linksref.html %}

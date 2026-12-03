@@ -1,5 +1,6 @@
 ---
 
+
 layout:     post
 title:      "Hello 2021"
 description: " \"Hello World, Hello Blog\""
@@ -7,6 +8,7 @@ date:       2021-08-27 12:00:00
 author:     "Yuan"
 catalog: true
 hiden: false
+categories: [Blogging]
 tags:
     - Life
 ---

@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "jekyll theme information tags"
 description: "note warning tip important callout"
@@ -7,6 +8,7 @@ date: 2022-05-29 19:08:48
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Blogging]
 tags: [jekyll,markdown,note,warning,tip,important,callout]
 ---
 {% include linksref.html %}

@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Supply Chain Acharya - Data simulation details"
 description: "Gen AI Capstone 2025Q1"
@@ -7,6 +8,7 @@ date: 2025-04-14 20:06:35
 header-style: text
 catalog: true
 author: "Sonney George, Hari Priya Ramamoorthy, Yuan Shang, Toshal Warke (Alphabetical Order)"
+categories: [AI]
 tags: [Gen AI Intensive Course with Google, Kaggle, Generative AI, Few Shot Learning,  Agent, CoT, Function Calling, Langraph, Supply Chain,Simulation]
 ---
 {% include linksref.html %}

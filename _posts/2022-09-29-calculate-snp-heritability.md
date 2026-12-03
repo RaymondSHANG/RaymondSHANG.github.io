@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 math: true
 title: "Calculate SNP Heritability"
@@ -8,6 +9,7 @@ date: 2022-09-29 14:59:07
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [SumHer,GWAS,Heritability Model,tagging,awk]
 ---
 {% include linksref.html %}

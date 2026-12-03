@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "”google scholar part1”"
 description: "”using selenium”"
@@ -7,6 +8,7 @@ date: 2022-01-03 21:40:28
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [selenium,chromedriver,CAPTCHA,python]
 ---
 

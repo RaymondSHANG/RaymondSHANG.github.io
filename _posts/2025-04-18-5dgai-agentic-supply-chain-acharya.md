@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "SupplyChain Acharya:AI Agent for Retail Challenge"
 description: "Gen AI Capstone 2025Q1 by Kaggle"
@@ -7,6 +8,7 @@ date: 2025-04-18 14:24:45
 header-style: text
 catalog: true
 author: "Sonney George, Hari Priya Ramamoorthy, Yuan Shang, Toshal Warke (Alphabetical Order)"
+categories: [AI]
 tags: [Gen AI Intensive Course with Google, Kaggle, Generative AI, Few Shot Learning,  Agent, CoT, Function Calling, Langraph, Supply Chain,Simulation,Inventory Management, AIinLogistics, RetailTech]
 ---
 {% include linksref.html %}

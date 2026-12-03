@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Rmarkdown chunk code options"
 description: "Hide code, text output, messages, or plots"
@@ -7,6 +8,7 @@ date: 2022-08-31 10:05:30
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [R, Markdown, chunk code, options]
 ---
 {% include linksref.html %}

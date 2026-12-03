@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 math: true
 title: "Quantifying Cumulative Lift Variance in Time Based Regression"
@@ -8,6 +9,7 @@ date: 2026-02-20 00:51:13
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [TBR, Lift, Post Experiment, Cumulative Effect, Google]
 ---
 {% include linksref.html %}

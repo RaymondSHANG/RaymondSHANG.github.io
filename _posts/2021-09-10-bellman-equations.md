@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Bellman Equations"
 description: "Deep reinforcement learning series"
@@ -7,6 +8,7 @@ date: 2021-09-10 17:35:30
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: 
     - Bellman Equation
     - Reinforecement Learning

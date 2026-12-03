@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "config R libPath in ubuntu"
 description: "by specify lib"
@@ -7,6 +8,7 @@ date: 2022-07-07 10:17:29
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [R,.libPath(),ubuntu,lib]
 ---
 {% include linksref.html %}

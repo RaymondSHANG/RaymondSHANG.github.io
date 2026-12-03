@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 math: true
 title: "Sampling Methods"
@@ -8,6 +9,7 @@ date: 2022-02-22 15:57:08
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [Markov Chain, MCMC, Metropolis–Hastings, Bayesian]
 ---
 > 学而时习之,不亦乐乎

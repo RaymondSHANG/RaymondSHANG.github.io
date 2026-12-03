@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "ssh keygen ssh add"
 description: "ssh kegen"
@@ -7,6 +8,7 @@ date: 2021-08-30 17:30:04
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Production]
 tags: [system,github,ssh,keygen,ssh-keygen]
 ---
 

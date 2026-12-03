@@ -1,5 +1,6 @@
 ---
 
+
 layout: post
 title: "Multiple Comparisons After ANOVA"
 description: "with p adjusted"
@@ -7,6 +8,7 @@ date: 2022-02-03 16:18:49
 header-style: text
 catalog: true
 author: "Yuan"
+categories: [Data Science]
 tags: [R,multcomp,lsmeans]
 ---
 >stay hungry
