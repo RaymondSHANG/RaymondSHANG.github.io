@@ -15,7 +15,8 @@ See the [full list on Google Scholar](https://scholar.google.com/citations?user=
 6. Unarta I, ..., **Shang Y**, et al. (2021). Entropy of stapled peptide inhibitors in free state is the major contributor to the improvement of binding affinity with the GK domain. *RSC Chemical Biology* 2, 1274–1284.
 7. **Shang Y**\*, Mishra A, et al. (2020). Evidence in support of chromosomal sex influencing plasma based metabolome vs APOE genotype influencing brain metabolome profile in humanized APOE male and female mice. *PLoS One* 15, e0225392.
 8. Zeng M, **Shang Y**, et al. (2016). Phase transition in postsynaptic densities underlies formation of synaptic complexes and synaptic plasticity. *Cell* 166, 1163–1175.
-9. Zhu J, **Shang Y**, Zhang M (2016). Mechanistic basis of MAGUK-organized complexes in synaptic development and signalling. *Nature Reviews Neuroscience* 17, 209–223.
-10. Zhu J\*, **Shang Y**\*, et al. (2011). Guanylate kinase domains of the MAGUK family scaffold proteins as specific phospho-protein-binding modules. *The EMBO Journal* 30, 4986–4997.
+9. Zeng M\*, **Shang Y**\*, Guo T, et al. (2016). A binding site outside the canonical PDZ domain determines the specific interaction between Shank and SAPAP and their function. *PNAS* 113, E3081–E3090.
+10. Zhu J, **Shang Y**, Zhang M (2016). Mechanistic basis of MAGUK-organized complexes in synaptic development and signalling. *Nature Reviews Neuroscience* 17, 209–223.
+11. Zhu J\*, **Shang Y**\*, et al. (2011). Guanylate kinase domains of the MAGUK family scaffold proteins as specific phospho-protein-binding modules. *The EMBO Journal* 30, 4986–4997.
 
 \* Co-first author
