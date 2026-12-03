@@ -5,7 +5,7 @@ order: 6
 
 ## Publications
 
-Before moving into data science, I spent my academic career collaborating with brilliant researchers across protein structure, simulations, inhibitor design, omics data analysis, clinical research, and drug repurposing. That cross-disciplinary, data-heavy work produced 30+ peer-reviewed publications with 2,500+ citations — and taught me to adapt quickly across domains while grounding every decision in data. See the [full list on Google Scholar](https://scholar.google.com/citations?user=APooktAAAAAJ).
+Data science has been the common thread across my career. I've collaborated with brilliant researchers in protein structure, simulations, inhibitor design, omics data analysis, clinical research, and drug repurposing — cross-disciplinary, data-heavy work that produced 30+ peer-reviewed publications with 2,500+ citations, and taught me to adapt quickly across domains while grounding every decision in data. See the [full list on Google Scholar](https://scholar.google.com/citations?user=APooktAAAAAJ).
 
 ### Selected Publications
 
