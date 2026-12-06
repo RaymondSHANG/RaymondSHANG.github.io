@@ -2,7 +2,7 @@
 title: "From a domain name to a live website with Namecheap, Cloudflare, and GitHub"
 date: 2026-12-05
 categories: [Production]
-tags: [cloudflare, github, dns, deployment]
+tags: [cloudflare, github, dns, deployment, namecheap, cicd]
 description: "A step-by-step guide to registering a domain, publishing a static site on Cloudflare Workers, connecting the domain, and deploying updates from GitHub."
 ---
 
@@ -132,3 +132,14 @@ git push origin main
 Open the build in Cloudflare and match its commit to the one you just pushed. Once the deployment succeeds, refresh your custom domain and look for the new heading. This time there’s no manual `wrangler deploy` command. The changed page is the evidence that the entire path works, from the file on your laptop through GitHub to a visitor’s browser.
 
 The most useful thing I kept from the setup was the temporary test URL. If the next release fails on both addresses, I can start with the build and deployment logs. If the Worker address serves the right page and the custom domain doesn’t, I know to start with DNS, the domain binding, and HTTPS.
+
+## 8. Inspect and roll back a deployment
+
+Once pushes deploy automatically, the skill that matters is reading the pipeline when something goes wrong. Cloudflare keeps every deployment with its commit and logs.
+
+1. In Cloudflare, open **Workers & Pages → my-static-site → Deployments**. Each entry lists the commit hash and status. Run `git log -1` locally and match the hash to confirm which push produced a deployment.
+2. Open a failed deployment to read its logs. The build step runs `npm run build`; the deploy step runs `npx wrangler deploy`. Most failures trace back to the build command or a wrong `assets.directory`.
+3. Test both addresses. If the `workers.dev` URL serves the new page but the custom domain does not, the code is fine and the problem is DNS or the domain binding. If both fail, start with the build logs.
+4. To recover quickly, select an earlier deployment from the list and roll back while you fix the code.
+
+**Checkpoint:** `git log -1` and the latest deployment show the same commit, and a rollback brings the previous version back on both addresses.
