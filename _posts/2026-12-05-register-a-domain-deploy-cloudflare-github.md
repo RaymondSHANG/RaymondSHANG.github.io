@@ -45,6 +45,17 @@ const fs = require("node:fs");
 fs.cpSync("public", "dist", { recursive: true });
 JS
 npm pkg set scripts.build="node build.cjs"
+mkdir test
+cat > test/site.test.cjs <<'JS'
+const { test } = require("node:test");
+const assert = require("node:assert");
+const fs = require("node:fs");
+test("homepage exists", () => {
+  assert.ok(fs.existsSync("public/index.html"));
+});
+JS
+npm pkg set scripts.test="node --test"
+npm pkg set scripts.deploy="npm test && npx wrangler deploy"
 ```
 
 Create a file named `wrangler.jsonc` beside `package.json`:
@@ -64,7 +75,7 @@ On GitHub, create an empty **private** repository named `my-static-site`. For th
 ```bash
 printf 'node_modules/\ndist/\n.wrangler/\n' > .gitignore
 git init -b main   # Git 2.28+; else: git init && git checkout -b main
-git add .gitignore public build.cjs package.json package-lock.json wrangler.jsonc
+git add .gitignore public build.cjs test package.json package-lock.json wrangler.jsonc
 git commit -m "Add the first version of the site"
 git remote add origin https://github.com/YOUR-ACCOUNT/my-static-site.git
 git push -u origin main
@@ -130,6 +141,16 @@ git push origin main
 ```
 
 Open the build in Cloudflare and match its commit to the one you just pushed. Once the deployment succeeds, refresh your custom domain and look for the new heading. This time there’s no manual `wrangler deploy` command. The changed page is the evidence that the entire path works, from the file on your laptop through GitHub to a visitor’s browser.
+
+### Deploy from local
+
+From the project root, run:
+
+```bash
+npm test && npx wrangler deploy
+```
+
+Tests run first, and Wrangler only deploys when they pass. This command is also written into `package.json` in step 2 as `npm run deploy`, so either form works. It's the same test-then-deploy sequence the Git integration runs — useful for publishing a change straight from your laptop before committing it.
 
 The most useful thing I kept from the setup was the temporary test URL. If the next release fails on both addresses, I can start with the build and deployment logs. If the Worker address serves the right page and the custom domain doesn’t, I know to start with DNS, the domain binding, and HTTPS.
 
