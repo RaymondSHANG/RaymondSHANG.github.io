@@ -26,19 +26,3 @@
   hr.faded { border: 0; border-top: 1px solid rgba(128, 128, 128, .3); margin: 1.5rem 0; }
   hr.shaded { border: 0; border-top: 2px solid rgba(128, 128, 128, .2); margin: 1.5rem 0; }
 </style>
-
-<!-- HTMLAnnotator: per-post annotation (enable by adding `annotation_id` to a post's front matter) -->
-{% if page.annotation_id %}
-<script defer src="{{ '/assets/js/htmlannotator.min.js' | relative_url }}"></script>
-<script>
-  document.addEventListener('DOMContentLoaded', function () {
-    if (typeof HTMLAnnotator !== 'undefined') {
-      HTMLAnnotator.init({
-        documentId: {{ page.annotation_id | jsonify }},
-        trackAuthor: true,
-        offline: true
-      });
-    }
-  });
-</script>
-{% endif %}
