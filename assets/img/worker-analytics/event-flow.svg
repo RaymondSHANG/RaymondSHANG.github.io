@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" role="img" aria-label="A browser sends a small event to a Worker, D1 stores it, and the site owner reads the daily report.">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#9ca3af"/>
+    </marker>
+  </defs>
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <rect x="20" y="40" width="140" height="56" rx="8" fill="#eef2ff" stroke="#4f46e5"/>
+    <text x="90" y="65" font-size="14" fill="#1f2937" text-anchor="middle">Browser</text>
+    <text x="90" y="83" font-size="12" fill="#6b7280" text-anchor="middle">POST /api/events</text>
+
+    <rect x="290" y="40" width="140" height="56" rx="8" fill="#eef2ff" stroke="#4f46e5"/>
+    <text x="360" y="65" font-size="14" fill="#1f2937" text-anchor="middle">Worker</text>
+    <text x="360" y="83" font-size="12" fill="#6b7280" text-anchor="middle">assigns date</text>
+
+    <rect x="560" y="40" width="140" height="56" rx="8" fill="#eef2ff" stroke="#4f46e5"/>
+    <text x="630" y="65" font-size="14" fill="#1f2937" text-anchor="middle">D1</text>
+    <text x="630" y="83" font-size="12" fill="#6b7280" text-anchor="middle">one row</text>
+
+    <rect x="290" y="170" width="140" height="56" rx="8" fill="#fefce8" stroke="#ca8a04"/>
+    <text x="360" y="195" font-size="14" fill="#1f2937" text-anchor="middle">Site owner</text>
+    <text x="360" y="213" font-size="12" fill="#6b7280" text-anchor="middle">reads daily report</text>
+  </g>
+  <g stroke="#9ca3af" stroke-width="1.5" fill="none">
+    <line x1="160" y1="68" x2="282" y2="68" marker-end="url(#arrowhead)"/>
+    <line x1="430" y1="68" x2="552" y2="68" marker-end="url(#arrowhead)"/>
+    <path d="M630 96 V132 H360 V162" marker-end="url(#arrowhead)"/>
+  </g>
+</svg>
